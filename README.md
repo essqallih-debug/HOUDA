@@ -3,12 +3,14 @@
 Does trust in national institutions make people more likely to vote, or less?
 The literature points both ways: trust can signal legitimacy and mobilise, or it
 can signal satisfaction and demobilise. This repository holds the analysis behind
-a two-part empirical test of that question across twelve Arab countries.
+a two-part empirical test of that question using the Arab Barometer.
 
-**Data.** Arab Barometer, Wave VII (2021–2022): Algeria, Egypt, Iraq, Jordan,
-Kuwait, Lebanon, Libya, Mauritania, Morocco, Palestine, Sudan and Tunisia,
-sampled by stratified probability design. Analytic sample **N = 20,034** after
-excluding "Don't know" and "Refused" responses.
+**Data.** Arab Barometer, Wave VII (2021–2022), which surveyed twelve countries
+by stratified probability design. Nine of them have valid data on all the items
+used here: Iraq, Jordan, Lebanon, Libya, Mauritania, Morocco, Palestine, Sudan
+and Tunisia (Algeria, Egypt and Kuwait drop out). Analytic sample **N = 20,034**
+after excluding "Don't know" and "Refused" responses (N = 19,525 in Report 2,
+which also requires valid political interest and age).
 
 **Outcome.** Self-reported turnout in the most recent parliamentary election
 (`Q301A`, binary).
@@ -65,6 +67,10 @@ project root, so the analysis runs on any machine without editing the code.
 
 ## Limitations
 
+**Note on Report 1.** In Report 1, age refusals (code 99999) were not recoded
+as missing. Report 2 corrects this, so its estimates should be taken as the
+reference results.
+
 Turnout is self-reported, and over-reporting is well documented in survey
 research. The design is cross-sectional, so all estimates are associational, not
 causal. Country fixed effects absorb time-invariant national differences but do
@@ -74,7 +80,7 @@ not address individual-level confounding.
 
 ## Author
 
-**Houda ES-SQALLI** - MSc student, Behavioral and Social Sciences for Public
+**Houda Es-sqalli** - MSc student, Behavioral and Social Sciences for Public
 Policy, Mohammed VI Polytechnic University (FGSES), Rabat.
 
 ## License
