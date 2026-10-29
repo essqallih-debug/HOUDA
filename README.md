@@ -5,6 +5,11 @@ The literature points both ways: trust can signal legitimacy and mobilise, or it
 can signal satisfaction and demobilise. This repository holds the analysis behind
 a two-part empirical test of that question using the Arab Barometer.
 
+**Preprint.** The results are written up in a sole-authored paper:
+Es-sqalli, H. (2026). *Knowing or believing? Political interest, institutional
+trust and turnout in the Arab world* [Preprint]. SocArXiv.
+<https://doi.org/10.31235/osf.io/nwcju_v1>
+
 **Data.** Arab Barometer, Wave VII (2021–2022), which surveyed twelve countries
 by stratified probability design. Nine of them have valid data on all the items
 used here: Iraq, Jordan, Lebanon, Libya, Mauritania, Morocco, Palestine, Sudan
